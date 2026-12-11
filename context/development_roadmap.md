@@ -3,10 +3,10 @@
 Follow these phases sequentially. Do not start a new phase until the current phase passes its verification criteria.
 
 ## Phase 1: Project Skeleton & Memory Bus
-- [ ] Set up project structure, build system, and basic window/frontend shell (e.g., SDL2, Winit/Pixels, or Canvas).
-- [ ] Implement the `Bus` struct with byte (`u8`), halfword (`u16`), and word (`u32`) read/write methods.
-- [ ] Implement memory mirroring for EWRAM, IWRAM, Palette, VRAM, and OAM.
-- [ ] Implement ROM loading (up to 32MB) and BIOS loading (support both official 16KB BIOS and HLE/open-source replacement BIOS).
+- [x] Set up project structure, build system, and basic window/frontend shell (e.g., SDL2, Winit/Pixels, or Canvas).
+- [x] Implement the `Bus` struct with byte (`u8`), halfword (`u16`), and word (`u32`) read/write methods.
+- [x] Implement memory mirroring for EWRAM, IWRAM, Palette, VRAM, and OAM.
+- [x] Implement ROM loading (up to 32MB) and BIOS loading (support both official 16KB BIOS and HLE/open-source replacement BIOS).
 - **Verification:** Unit tests confirming unaligned reads (ARM rotation behavior) and memory mirror boundaries work accurately.
 
 ## Phase 2: ARM7TDMI CPU Core (ARM & THUMB)

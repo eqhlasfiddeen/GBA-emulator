@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GBA Emulator</title>
+    <link rel="stylesheet" href="/src/frontend/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>GBA Emulator</h1>
+      <canvas id="screen" width="240" height="160"></canvas>
+
+      <div class="controls">
+        <label class="button">
+          Load ROM
+          <input id="rom-input" type="file" accept=".gba,.agb,.bin" hidden />
+        </label>
+        <label class="button secondary">
+          Load BIOS (optional)
+          <input id="bios-input" type="file" accept=".bin,.rom" hidden />
+        </label>
+      </div>
+      <p class="hint">You can also drag and drop a ROM onto the page.</p>
+
+      <section class="panel">
+        <h2>Status</h2>
+        <dl id="status"></dl>
+      </section>
+
+      <section class="panel">
+        <h2>Memory peek</h2>
+        <pre id="memory"></pre>
+      </section>
+    </main>
+    <script type="module" src="/src/frontend/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+
+# Never commit copyrighted ROMs, BIOS dumps or save files
+*.gba
+*.agb
+*.bin
+*.sav
